@@ -290,16 +290,18 @@
             </div>
             <div class="fsr-field__value" id="fsrDatesValue">
 
-               <ng-container *ngIf="formattedDepartureDate || formattedArrivalDate; else noDates">
+                <ng-container *ngIf="formattedDepartureDate || formattedArrivalDate; else noDates">
   {{ formattedDepartureDate  }}
 
-  <ng-container *ngIf="formattedArrivalDate  ;else noDates1">
+  <ng-container *ngIf="formattedArrivalDate&& flightForm.get('tripType')?.value === 'roundtrip' ;else noDates1">
     –
     {{ formattedArrivalDate }}
   </ng-container>
   <ng-template #noDates1>
-  - Select Arrival date
-</ng-template>
+    <ng-container *ngIf="flightForm.get('tripType')?.value === 'roundtrip'">
+      - Select Arrival date
+    </ng-container>
+  </ng-template>
 </ng-container>
 
 <ng-template #noDates>
@@ -347,13 +349,15 @@
                         <ng-container *ngIf="formattedDepartureDate || formattedArrivalDate; else noDates">
   {{ formattedDepartureDate  }}
 
-  <ng-container *ngIf="formattedArrivalDate  ;else noDates1">
+  <ng-container *ngIf="formattedArrivalDate&& flightForm.get('tripType')?.value === 'roundtrip' ;else noDates1">
     –
     {{ formattedArrivalDate }}
   </ng-container>
   <ng-template #noDates1>
-  - Select Arrival date
-</ng-template>
+    <ng-container *ngIf="flightForm.get('tripType')?.value === 'roundtrip'">
+      - Select Arrival date
+    </ng-container>
+  </ng-template>
 </ng-container>
 
 <ng-template #noDates>
