@@ -13,10 +13,10 @@ export class SharedService {
 
   private data = {
     companyName: "Flighthelpbuddy",
-    phoneNumber: "0 (000) 000-0000",
-    flightContactNumber: "0 (000) 000-0000",
-    hotelContactNumber: "0 (000) 000-0000",
-    cruiseContactNumber: "0 (000) 000-0000",
+    phoneNumber: "+1-888-230-2647",
+    flightContactNumber: "+1-888-230-2647",
+    hotelContactNumber: "+1-888-230-2647",
+    cruiseContactNumber: "+1-888-230-2647",
     email: "connect@Flighthelpbuddy.com",
     sendemail: ["connect@Flighthelpbuddy.com"],
     link: "https://Flighthelpbuddy.com/",

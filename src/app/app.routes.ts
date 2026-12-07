@@ -72,7 +72,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Buy Cheap Airline Tickets | Flighthelpbuddy",
           metaDescription:
-            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call 0 (000) 000-0000 for the best deals on domestic and international fares.",
+            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call +1-888-230-2647 for the best deals on domestic and international fares.",
         },
       },
       {
@@ -85,7 +85,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Cheap International Flights Tickets| Flighthelpbuddy",
           metaDescription:
-            "Find cheap international flights with Flighthelpbuddy. Get the best fares worldwide—call 0 (000) 000-0000 now for deals and 24/7 booking support!",
+            "Find cheap international flights with Flighthelpbuddy. Get the best fares worldwide—call +1-888-230-2647 now for deals and 24/7 booking support!",
         },
       },
       {
@@ -98,7 +98,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Cheap International Flights Tickets| Flighthelpbuddy",
           metaDescription:
-            "Find cheap international flights with Flighthelpbuddy. Get the best fares worldwide—call 0 (000) 000-0000 now for deals and 24/7 booking support!",
+            "Find cheap international flights with Flighthelpbuddy. Get the best fares worldwide—call +1-888-230-2647 now for deals and 24/7 booking support!",
         },
       },
       {
@@ -152,7 +152,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Buy Cheap Airline Tickets | Flighthelpbuddy",
           metaDescription:
-            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call 0 (000) 000-0000 for the best deals on domestic and international fares.",
+            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call +1-888-230-2647 for the best deals on domestic and international fares.",
         },
       },
       {
@@ -165,7 +165,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Buy Cheap Airline Tickets | Flighthelpbuddy",
           metaDescription:
-            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call 0 (000) 000-0000 for the best deals on domestic and international fares.",
+            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call +1-888-230-2647 for the best deals on domestic and international fares.",
         },
       },
 
@@ -179,7 +179,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Buy Cheap Airline Tickets | Flighthelpbuddy",
           metaDescription:
-            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call 0 (000) 000-0000 for the best deals on domestic and international fares.",
+            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call +1-888-230-2647 for the best deals on domestic and international fares.",
         },
       },
       {
@@ -192,7 +192,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Buy Cheap Airline Tickets | Flighthelpbuddy",
           metaDescription:
-            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call 0 (000) 000-0000 for the best deals on domestic and international fares.",
+            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call +1-888-230-2647 for the best deals on domestic and international fares.",
         },
       },
       {
@@ -218,7 +218,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Buy Cheap Airline Tickets | Flighthelpbuddy",
           metaDescription:
-            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call 0 (000) 000-0000 for the best deals on domestic and international fares.",
+            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call +1-888-230-2647 for the best deals on domestic and international fares.",
         },
       },
       {
@@ -335,7 +335,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Buy Cheap Airline Tickets | Flighthelpbuddy",
           metaDescription:
-            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call 0 (000) 000-0000 for the best deals on domestic and international fares.",
+            "Buy cheap airline tickets for one-way or round-trip flights with Flighthelpbuddy. Call +1-888-230-2647 for the best deals on domestic and international fares.",
         },
       },
       {
@@ -1263,7 +1263,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Find Group Flight Booking Discount | Flighthelpbuddy",
           metaDescription:
-            "Save big on group flight bookings with Flighthelpbuddy! Call 0 (000) 000-0000 now for exclusive discounts on travel for families, friends, or corporate groups.",
+            "Save big on group flight bookings with Flighthelpbuddy! Call +1-888-230-2647 now for exclusive discounts on travel for families, friends, or corporate groups.",
         },
       },
       {
@@ -1278,7 +1278,7 @@ export const routes: Routes = [
           metaTitle:
             "Cheap International Flights in USA - Airlines Tickets | Flighthelpbuddy",
           metaDescription:
-            "Find cheap international flights with Flighthelpbuddy. Get the best fares worldwide—call 0 (000) 000-0000 now for deals and 24/7 booking support!",
+            "Find cheap international flights with Flighthelpbuddy. Get the best fares worldwide—call +1-888-230-2647 now for deals and 24/7 booking support!",
         },
       },
       {
@@ -1291,7 +1291,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Taxes & Fees - Airlines Tickets | Flighthelpbuddy",
           metaDescription:
-            "Find information about taxes and fees for flights with Flighthelpbuddy. Call 0 (000) 000-0000 for assistance!",
+            "Find information about taxes and fees for flights with Flighthelpbuddy. Call +1-888-230-2647 for assistance!",
         },
       },
       {
@@ -1304,7 +1304,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Taxes & Fees - Airlines Tickets | Flighthelpbuddy",
           metaDescription:
-            "Find information about taxes and fees for flights with Flighthelpbuddy. Call 0 (000) 000-0000 for assistance!",
+            "Find information about taxes and fees for flights with Flighthelpbuddy. Call +1-888-230-2647 for assistance!",
         },
       },
       {
@@ -1324,7 +1324,7 @@ export const routes: Routes = [
         data: {
           metaTitle: "Affiliate Program - Airlines Tickets | Flighthelpbuddy",
           metaDescription:
-            "Find information about affiliate program for flights with Flighthelpbuddy. Call 0 (000) 000-0000 for assistance!",
+            "Find information about affiliate program for flights with Flighthelpbuddy. Call +1-888-230-2647 for assistance!",
         },
       },
       {
